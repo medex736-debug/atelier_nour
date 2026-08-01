@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Consultation — Atelier Nour</title>
+  <meta name="description" content="Schedule a design consultation with Atelier Nour. Pick a date and time that works for you.">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- NAVIGATION -->
+  <nav class="nav nav--solid" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">Atelier Nour</a>
+      <div class="nav__links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="portfolio.html" class="nav__link">Portfolio</a>
+        <a href="services.html" class="nav__link">Services</a>
+        <a href="about.html" class="nav__link">About</a>
+        <a href="journal.html" class="nav__link">Journal</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+        <a href="booking.html" class="btn btn--primary nav__cta">Book a Consultation</a>
+      </div>
+      <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav__mobile" aria-hidden="true">
+    <a href="index.html" class="nav__link">Home</a>
+    <a href="portfolio.html" class="nav__link">Portfolio</a>
+    <a href="services.html" class="nav__link">Services</a>
+    <a href="about.html" class="nav__link">About</a>
+    <a href="journal.html" class="nav__link">Journal</a>
+    <a href="contact.html" class="nav__link">Contact</a>
+    <a href="booking.html" class="btn btn--primary">Book a Consultation</a>
+  </div>
+
+  <main id="main">
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+      <div class="container">
+        <p class="subheading">Get Started</p>
+        <h1 class="page-header__title">Book a Consultation</h1>
+        <p class="page-header__desc">Select a date and time, then tell us about your project. We'll be in touch within 24 hours.</p>
+      </div>
+    </section>
+
+    <!-- BOOKING FLOW -->
+    <section class="section">
+      <div class="container">
+        <div class="booking-flow">
+
+          <!-- STEP 1: Date + Time -->
+          <div class="booking-step active" id="step-date">
+            <p class="booking-step__title">1. Choose a Date</p>
+
+            <div class="calendar">
+              <div class="calendar__header">
+                <button class="calendar__nav-btn" id="cal-prev" aria-label="Previous month">&larr;</button>
+                <h3 class="calendar__title" id="cal-month-year"></h3>
+                <button class="calendar__nav-btn" id="cal-next" aria-label="Next month">&rarr;</button>
+              </div>
+              <div class="calendar__weekdays">
+                <span class="calendar__weekday">Sun</span>
+                <span class="calendar__weekday">Mon</span>
+                <span class="calendar__weekday">Tue</span>
+                <span class="calendar__weekday">Wed</span>
+                <span class="calendar__weekday">Thu</span>
+                <span class="calendar__weekday">Fri</span>
+                <span class="calendar__weekday">Sat</span>
+              </div>
+              <div class="calendar__days" id="cal-days">
+                <!-- JS renders days here -->
+              </div>
+            </div>
+
+            <div id="time-slots" style="display:none; margin-top:var(--sp-4);">
+              <!-- JS renders time slots here -->
+            </div>
+          </div>
+
+          <!-- STEP 2: Booking Form -->
+          <div class="booking-step" id="step-form">
+            <p class="booking-step__title">2. Your Details</p>
+
+            <form id="booking-form" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="book-name">Full Name *</label>
+                <input type="text" id="book-name" class="form-input" placeholder="Jane Doe" required>
+                <p class="form-error">Please enter your name</p>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="book-email">Email *</label>
+                <input type="email" id="book-email" class="form-input" placeholder="jane@example.com" required>
+                <p class="form-error">Please enter a valid email</p>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="book-phone">Phone *</label>
+                <input type="tel" id="book-phone" class="form-input" placeholder="+33 1 42 00 00 00" required>
+                <p class="form-error">Please enter a valid phone number</p>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="book-type">Project Type</label>
+                <select id="book-type" class="form-select">
+                  <option value="">Select a type...</option>
+                  <option value="residential">Residential</option>
+                  <option value="commercial">Commercial</option>
+                  <option value="other">Other / Not Sure</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="book-message">Tell us about your project</label>
+                <textarea id="book-message" class="form-textarea" placeholder="Brief description of your space, timeline, and what you're looking for..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--lg" style="width:100%">Confirm Booking</button>
+            </form>
+          </div>
+
+          <!-- STEP 3: Confirmation -->
+          <div class="booking-step" id="step-confirm">
+            <div class="confirmation">
+              <div class="confirmation__icon">✓</div>
+              <h2 class="confirmation__title">Consultation Booked</h2>
+              <div class="confirmation__details" id="confirm-details">
+                <!-- Filled by JS -->
+              </div>
+              <p class="text-small text-muted" style="margin-bottom:var(--sp-4)">
+                We'll send a confirmation email shortly. If you need to reschedule, please contact us at <a href="mailto:hello@ateliernour.studio" style="color:var(--c-brass)">hello@ateliernour.studio</a>.
+              </p>
+              <button id="book-another" class="btn btn--ghost">Book Another</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__logo">Atelier Nour</p>
+          <p class="footer__tagline">A boutique interior and architectural design studio. We create quiet, considered spaces for the way you live.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Quick Links</h4>
+          <div class="footer__links">
+            <a href="index.html" class="footer__link">Home</a>
+            <a href="portfolio.html" class="footer__link">Portfolio</a>
+            <a href="services.html" class="footer__link">Services</a>
+            <a href="about.html" class="footer__link">About</a>
+            <a href="contact.html" class="footer__link">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contact</h4>
+          <div class="footer__links">
+            <span class="footer__link">42 Rue de la Paix, 75002 Paris</span>
+            <a href="mailto:hello@ateliernour.studio" class="footer__link">hello@ateliernour.studio</a>
+            <a href="tel:+33142681234" class="footer__link">+33 1 42 68 12 34</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Follow Us</h4>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 21c1-3 2-6 2.5-8.5.5-2.5 1-4 2.5-4s2 1.5 2 3-1 3-1 3"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2025 Atelier Nour. All rights reserved.</p>
+        <p class="footer__demo-note">Concept/demo project. Bookings are not real — no backend is connected.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/scroll-reveal.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>
