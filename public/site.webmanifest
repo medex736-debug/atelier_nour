@@ -1,0 +1,19 @@
+{
+  "name": "Atelier Nour",
+  "short_name": "Atelier Nour",
+  "description": "Boutique interior and architectural design studio — quiet luxury, timeless design.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#161411",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "lang": "en",
+  "dir": "ltr"
+}

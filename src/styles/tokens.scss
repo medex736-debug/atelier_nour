@@ -1,0 +1,261 @@
+// ============================================================================
+// ATELIER NOUR — Design Tokens (Sass)
+// Refined premium design system for a $1M-quality studio website
+// ============================================================================
+
+// ── Colors ──
+// Warm neutral palette with brass accent — quiet luxury aesthetic
+$c-black:       #161411;
+$c-charcoal:    #2A2723;
+$c-ink:         #23201B;
+$c-brass:       #A67C52;
+$c-brass-light: #C49A6C;
+$c-brass-dark:  #8A663E;
+$c-brass-faint: rgba(166, 124, 82, 0.10);
+$c-ivory:       #FAF7F2;
+$c-ivory-soft:  #F2ECE0;
+$c-white:       #FFFFFF;
+$c-beige:       #E8DFD3;
+$c-beige-soft:  #F0E9DB;
+$c-gray-light:  #D4CFC8;
+$c-gray-mid:    #9A9590;
+$c-gray-dark:   #6B6560;
+$c-gray-soft:   #8C8780;
+$c-overlay:     rgba(22, 20, 17, 0.45);
+$c-overlay-soft:rgba(22, 20, 17, 0.25);
+
+// Semantic colors
+$c-surface:     $c-white;
+$c-surface-alt: $c-ivory;
+$c-text:        $c-ink;
+$c-text-muted:  $c-gray-dark;
+$c-text-soft:   $c-gray-mid;
+$c-border:      $c-gray-light;
+$c-border-soft: rgba(212, 207, 200, 0.35);
+
+// ── Typography ──
+$ff-heading: 'Playfair Display', Georgia, 'Times New Roman', serif;
+$ff-body:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+$ff-mono:    'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+$fs-hero:    clamp(3.5rem, 7vw, 7rem);
+$fs-h1:      clamp(2.75rem, 4.5vw, 4.5rem);
+$fs-h2:      clamp(2.25rem, 3.5vw, 3.25rem);
+$fs-h3:      clamp(1.35rem, 2.2vw, 1.75rem);
+$fs-h4:      clamp(1.15rem, 1.6vw, 1.35rem);
+$fs-body:    1rem;
+$fs-small:   0.875rem;
+$fs-xs:      0.75rem;
+
+$lh-heading: 1.12;
+$lh-body:    1.75;
+$lh-tight:   1.3;
+$lh-loose:   2.1;
+
+$fw-light:   300;
+$fw-regular: 400;
+$fw-medium:  500;
+$fw-semibold: 600;
+$fw-bold:    700;
+
+$ls-tight:   -0.02em;
+$ls-normal:  0em;
+$ls-wide:    0.12em;
+$ls-wider:   0.22em;
+$ls-widest:  0.32em;
+
+// ── Spacing (8px base grid) ──
+$sp-0:   0;
+$sp-1:   0.5rem;   // 8px
+$sp-1_5: 0.75rem;  // 12px
+$sp-2:  1rem;     // 16px
+$sp-3:  1.5rem;   // 24px
+$sp-4:  2rem;     // 32px
+$sp-5:  3rem;     // 48px
+$sp-6:  4rem;     // 64px
+$sp-7:  6rem;     // 96px
+$sp-8:  8rem;     // 128px
+$sp-9:  10rem;    // 160px
+$sp-10: 12rem;    // 192px
+
+// ── Layout ──
+$max-w:        1280px;
+$max-w-narrow: 720px;
+$max-w-wide:   1520px;
+$max-w-xl:     1760px;
+$nav-h:        72px;
+$section-py:   clamp(5rem, 9vw, 10rem);
+$section-py-compact: clamp(3rem, 6vw, 6rem);
+
+// ── Borders & Radius ──
+$radius-sm:  6px;
+$radius-md:  12px;
+$radius-lg:  20px;
+$radius-xl:  32px;
+$radius-full: 9999px;
+$border-thin: 1px solid $c-border;
+$border-soft: 1px solid $c-border-soft;
+
+// ── Shadows (premium, subtle, layered) ──
+$shadow-sm:  0 1px 3px rgba(22, 20, 17, 0.06);
+$shadow-md:  0 6px 20px rgba(22, 20, 17, 0.07);
+$shadow-lg:  0 12px 40px rgba(22, 20, 17, 0.09);
+$shadow-xl:  0 24px 60px rgba(22, 20, 17, 0.11);
+$shadow-card-hover: 0 20px 50px rgba(22, 20, 17, 0.10);
+
+// ── Transitions ──
+$ease-out:   cubic-bezier(0.25, 1, 0.5, 1);
+$ease-in-out:cubic-bezier(0.45, 0, 0.55, 1);
+$ease-expo:  cubic-bezier(0.19, 1, 0.22, 1);
+$dur-fast:   0.25s;
+$dur-med:    0.5s;
+$dur-slow:   0.8s;
+$dur-slowest:1.2s;
+
+// ── Z-index ──
+$z-base:     1;
+$z-dropdown: 50;
+$z-nav:      100;
+$z-lightbox: 200;
+$z-modal:    300;
+$z-toast:    400;
+
+// ── Breakpoints ──
+$bp-mobile: 480px;
+$bp-tablet: 768px;
+$bp-desktop: 1024px;
+$bp-wide:    1360px;
+
+// ── CSS custom properties export ──
+:root {
+  // Colors
+  --c-black: #{$c-black};
+  --c-charcoal: #{$c-charcoal};
+  --c-ink: #{$c-ink};
+  --c-brass: #{$c-brass};
+  --c-brass-light: #{$c-brass-light};
+  --c-brass-dark: #{$c-brass-dark};
+  --c-brass-faint: #{$c-brass-faint};
+  --c-ivory: #{$c-ivory};
+  --c-ivory-soft: #{$c-ivory-soft};
+  --c-white: #{$c-white};
+  --c-beige: #{$c-beige};
+  --c-beige-soft: #{$c-beige-soft};
+  --c-gray-light: #{$c-gray-light};
+  --c-gray-mid: #{$c-gray-mid};
+  --c-gray-dark: #{$c-gray-dark};
+  --c-gray-soft: #{$c-gray-soft};
+  --c-overlay: #{$c-overlay};
+  --c-overlay-soft: #{$c-overlay-soft};
+  --c-surface: #{$c-surface};
+  --c-surface-alt: #{$c-surface-alt};
+  --c-text: #{$c-text};
+  --c-text-muted: #{$c-text-muted};
+  --c-text-soft: #{$c-text-soft};
+  --c-border: #{$c-border};
+  --c-border-soft: #{$c-border-soft};
+
+  // Typography
+  --ff-heading: #{$ff-heading};
+  --ff-body: #{$ff-body};
+  --ff-mono: #{$ff-mono};
+
+  --fs-hero: #{$fs-hero};
+  --fs-h1: #{$fs-h1};
+  --fs-h2: #{$fs-h2};
+  --fs-h3: #{$fs-h3};
+  --fs-h4: #{$fs-h4};
+  --fs-body: #{$fs-body};
+  --fs-small: #{$fs-small};
+  --fs-xs: #{$fs-xs};
+
+  --lh-heading: #{$lh-heading};
+  --lh-body: #{$lh-body};
+  --lh-tight: #{$lh-tight};
+  --lh-loose: #{$lh-loose};
+
+  --fw-light: #{$fw-light};
+  --fw-regular: #{$fw-regular};
+  --fw-medium: #{$fw-medium};
+  --fw-semibold: #{$fw-semibold};
+  --fw-bold: #{$fw-bold};
+
+  --ls-tight: #{$ls-tight};
+  --ls-normal: #{$ls-normal};
+  --ls-wide: #{$ls-wide};
+  --ls-wider: #{$ls-wider};
+  --ls-widest: #{$ls-widest};
+
+  // Spacing
+  --sp-0: #{$sp-0};
+  --sp-1: #{$sp-1};
+  --sp-1_5: #{$sp-1_5};
+  --sp-2: #{$sp-2};
+  --sp-3: #{$sp-3};
+  --sp-4: #{$sp-4};
+  --sp-5: #{$sp-5};
+  --sp-6: #{$sp-6};
+  --sp-7: #{$sp-7};
+  --sp-8: #{$sp-8};
+  --sp-9: #{$sp-9};
+  --sp-10: #{$sp-10};
+
+  // Layout
+  --max-w: #{$max-w};
+  --max-w-narrow: #{$max-w-narrow};
+  --max-w-wide: #{$max-w-wide};
+  --max-w-xl: #{$max-w-xl};
+  --nav-h: #{$nav-h};
+  --section-py: #{$section-py};
+  --section-py-compact: #{$section-py-compact};
+
+  // Border & Radius
+  --radius-sm: #{$radius-sm};
+  --radius-md: #{$radius-md};
+  --radius-lg: #{$radius-lg};
+  --radius-xl: #{$radius-xl};
+  --radius-full: #{$radius-full};
+  --border-thin: #{$border-thin};
+  --border-soft: #{$border-soft};
+
+  // Shadows
+  --shadow-sm: #{$shadow-sm};
+  --shadow-md: #{$shadow-md};
+  --shadow-lg: #{$shadow-lg};
+  --shadow-xl: #{$shadow-xl};
+  --shadow-card-hover: #{$shadow-card-hover};
+
+  // Transitions
+  --ease-out: #{$ease-out};
+  --ease-in-out: #{$ease-in-out};
+  --ease-expo: #{$ease-expo};
+  --dur-fast: #{$dur-fast};
+  --dur-med: #{$dur-med};
+  --dur-slow: #{$dur-slow};
+  --dur-slowest: #{$dur-slowest};
+
+  // Z-index
+  --z-base: #{$z-base};
+  --z-dropdown: #{$z-dropdown};
+  --z-nav: #{$z-nav};
+  --z-lightbox: #{$z-lightbox};
+  --z-modal: #{$z-modal};
+  --z-toast: #{$z-toast};
+}
+
+// Mixins for media queries
+@mixin mobile {
+  @media (min-width: #{$bp-mobile}) { @content; }
+}
+@mixin tablet {
+  @media (min-width: #{$bp-tablet}) { @content; }
+}
+@mixin desktop {
+  @media (min-width: #{$bp-desktop}) { @content; }
+}
+@mixin wide {
+  @media (min-width: #{$bp-wide}) { @content; }
+}
+@mixin reduced-motion {
+  @media (prefers-reduced-motion: reduce) { @content; }
+}

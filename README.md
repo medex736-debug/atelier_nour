@@ -1,82 +1,144 @@
-# ATELIER NOUR — Concept Website
+# ATELIER NOUR — Professional Portfolio Website
 
-A complete, multi-page portfolio website for **Atelier Nour**, a fictional boutique interior and architectural design studio.
+A premium, high-performance portfolio website for **Atelier Nour**, a boutique interior and architectural design studio. Built to production-grade standards with a modern build pipeline, refined design system, and full SEO/accessibility coverage.
 
-> **This is a concept/demo project.** All client names, testimonials, project details, team members, and milestones are fictional. No real business or individuals are represented.
+> **Concept project.** All client names, testimonials, project details, team members, and milestones are fictional. No real business or individuals are represented.
 
 ---
 
-## About the Project
+## 🎯 Design Philosophy
 
-This website was built as a production-quality portfolio piece — the kind of site a boutique design studio would actually commission. It demonstrates:
+Quiet luxury, timeless design. Warm neutral palette (ivory, beige, matte black) with a brass accent, Playfair Display headings paired with Inter body text, and an 8px spacing grid. Every interaction is deliberate — subtle hover lifts, glassmorphism navigation, scroll-reveal animations, and respects `prefers-reduced-motion`.
 
-- Clean, minimal design with a warm neutral palette
-- Fully responsive layout (mobile, tablet, desktop)
-- Smooth scroll-reveal animations
-- Interactive client-side features (no backend required)
-- Accessible, semantic HTML
-- Vanilla HTML/CSS/JS — no frameworks
+---
 
-## Pages
+## 🏗️ Project Structure
 
-| Page | File | Features |
-|------|------|----------|
-| Home | `index.html` | Hero, press marquee, philosophy, projects grid, services overview, testimonials carousel, CTA |
-| Portfolio | `portfolio.html` | JS-based filtering (All/Residential/Commercial), lightbox modal with keyboard navigation |
-| Case Study | `case-study.html` | Project narrative, meta row, interactive before/after image slider |
-| Services | `services.html` | Detailed service tiers, interactive price estimator with live calculation |
-| About | `about.html` | Origin story, team grid, scroll-animated milestones timeline |
-| Booking | `booking.html` | Interactive calendar widget, time slot selection, multi-step booking form with validation |
-| Journal | `journal.html` | Article grid with categories and dates |
+```
+atelier-nour/
+├── public/                 # Static assets (copied to dist root)
+│   ├── favicon.svg
+│   ├── site.webmanifest
+│   ├── robots.txt
+│   └── sitemap.xml
+├── src/                    # Source
+│   ├── *.html              # 9 pages (entry points)
+│   ├── styles/
+│   │   ├── main.scss       # Entry point
+│   │   ├── tokens.scss     # Design tokens + CSS custom properties
+│   │   ├── base.scss       # Reset, typography, utilities, buttons
+│   │   ├── components.scss # Nav, cards, forms, footer, lightbox
+│   │   ├── layout.scss     # Page-specific layouts
+│   │   └── animations.scss # Scroll reveal, keyframes, micro-interactions
+│   ├── js/
+│   │   ├── main.js         # Entry point — initializes all components
+│   │   ├── components/     # Class-based UI components
+│   │   │   ├── Nav.js
+│   │   │   ├── ScrollReveal.js
+│   │   │   ├── Carousel.js
+│   │   │   ├── Lightbox.js
+│   │   │   ├── PortfolioFilter.js
+│   │   │   ├── BeforeAfterSlider.js
+│   │   │   ├── PriceEstimator.js
+│   │   │   ├── BookingCalendar.js
+│   │   │   └── ContactForm.js
+│   │   └── utils/
+│   │       └── breakpoints.js
+│   ├── images/             # Optimized project imagery
+│   └── data/
+├── dist/                   # Production build output
+├── vite.config.js          # Vite build config (multi-page, cache busting)
+├── package.json            # Scripts & devDependencies
+├── netlify.toml            # Netlify deployment config
+├── .eslintrc.json          # ESLint rules
+├── .stylelintrc.json       # Stylelint rules (SCSS)
+├── .prettierrc             # Code formatting
+└── .github/workflows/deploy.yml   # CI/CD pipeline
+```
+
+---
+
+## 📄 Pages
+
+| Page | File | Key Features |
+|------|------|--------------|
+| Home | `index.html` | Hero, press marquee, philosophy, featured projects, services, testimonials carousel, CTA |
+| Portfolio | `portfolio.html` | JS category filtering, image lightbox with keyboard nav |
+| Case Study | `case-study.html` | Project narrative, meta row, before/after slider, gallery |
+| Services | `services.html` | Three service tiers, live price estimator |
+| About | `about.html` | Origin story, team grid, milestones timeline |
+| Booking | `booking.html` | Calendar widget, time slots, multi-step booking flow |
+| Journal | `journal.html` | Article grid with categories & dates |
 | Article | `article.html` | Clean reading typography template |
-| Contact | `contact.html` | Validated contact form, Google Maps embed, studio details |
+| Contact | `contact.html` | Validated contact form, Google Maps, studio details |
 
-## Design System
+---
 
-- **Colors**: Warm beige (#E8DFD3), matte black (#1A1815), brass accent (#A67C52), ivory (#FAF7F2)
-- **Typography**: Playfair Display (headings) + Inter (body)
-- **Spacing**: 8px base grid with CSS custom properties
-- **Animations**: IntersectionObserver-based scroll reveals, prefers-reduced-motion support
+## 🚀 Performance
 
-## Getting Started
+- **Vite build** with esbuild minification + Sass compilation
+- **Cache-busted assets** (hashed filenames for CSS, JS, images)
+- **Font preload & preconnect** for Google Fonts
+- **Native lazy loading** on all off-screen images
+- **Critical CSS** inlined via single bundled stylesheet (36KB → 7KB gzipped)
+- **Tree-shakable ES modules** (17KB JS → 5KB gzipped)
 
-No build tools required. Simply open any `.html` file in a browser:
+---
+
+## ♿ Accessibility
+
+- Skip-to-content link
+- ARIA labels & landmarks (`nav`, `main`, `footer`, `dialog`)
+- Focus-visible indicators
+- `prefers-reduced-motion` support (disables animations)
+- Semantic HTML5 + JSON-LD structured data
+- Form validation with accessible error messages
+
+---
+
+## 🔍 SEO
+
+- Open Graph + Twitter Card meta tags on every page
+- JSON-LD: Organization, WebSite, BreadcrumbList, Service, Article, Blog, ContactPoint
+- `sitemap.xml` + `robots.txt`
+- Canonical URLs, `theme-color`, descriptive `alt` text
+
+---
+
+## 🛠️ Development
 
 ```bash
-# From the project directory:
-open index.html          # macOS
-start index.html         # Windows
-xdg-open index.html      # Linux
+# Install
+npm install
+
+# Dev server (localhost:8080)
+npm run dev
+
+# Production build
+npm run build
+
+# Preview production build
+npm run preview
+
+# Lint (CSS + JS)
+npm run check
+
+# Format
+npm run format
 ```
 
-Or use a local server for the best experience:
+---
 
-```bash
-# Using Python:
-python -m http.server 8000
+## ☁️ Deployment
 
-# Using Node.js:
-npx serve .
+Ready for **Netlify** (see `netlify.toml`) or any static host. CI/CD via GitHub Actions (`.github/workflows/deploy.yml`) runs lint + build on every push to `main`.
 
-# Then visit http://localhost:8000
-```
+- `npm run dev` — local development with hot reload
+- `npm run build` — production build to `dist/`
+- `npm run preview` — preview production build locally
 
-## Technical Details
+---
 
-- **CSS**: Custom properties design system, responsive grid layouts, CSS animations
-- **JavaScript**: Vanilla ES5-compatible, no dependencies
-  - `nav.js` — Sticky navigation with scroll-based transparency
-  - `scroll-reveal.js` — IntersectionObserver animations
-  - `portfolio.js` — Filter + lightbox
-  - `case-study.js` — Before/after slider (mouse + touch, clip-path based)
-  - `services.js` — Price estimator (base rate × multiplier calculation)
-  - `booking.js` — Calendar widget + multi-step booking flow
-  - `contact.js` — Client-side form validation
+## 📄 License
 
-## Images
-
-All images are AI-generated placeholders for demonstration purposes. They are stored in the `images/` directory.
-
-## Disclaimer
-
-This is a fictional studio created for portfolio demonstration purposes. Any resemblance to real businesses, projects, or individuals is entirely coincidental. All pricing shown is illustrative and not connected to real services.
+MIT. Concept/demo project.

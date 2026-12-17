@@ -1,0 +1,147 @@
+// ============================================================================
+// ATELIER NOUR — Animations
+// Scroll-reveal, transitions, keyframes, premium micro-interactions
+// ============================================================================
+
+@use 'tokens' as *;
+
+// ── Scroll Reveal Base ──
+.reveal {
+  opacity: 0;
+  transform: translateY(34px);
+  transition:
+    opacity var(--dur-slow) var(--ease-out),
+    transform var(--dur-slow) var(--ease-out);
+}
+
+.reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Animation Variants ── */
+.reveal--fade { transform: none; }
+
+.reveal--left { transform: translateX(-48px); }
+
+.reveal--right { transform: translateX(48px); }
+
+.reveal--scale { transform: scale(0.96); }
+
+.reveal--scale.revealed { transform: scale(1); }
+
+.reveal--fade-up {
+  transform: translateY(24px);
+  opacity: 0;
+  transition:
+    opacity var(--dur-slow) var(--ease-out),
+    transform var(--dur-slow) var(--ease-out);
+}
+.reveal--fade-up.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Stagger Delays ── */
+.reveal[data-stagger="1"] { transition-delay: 0.08s; }
+.reveal[data-stagger="2"] { transition-delay: 0.16s; }
+.reveal[data-stagger="3"] { transition-delay: 0.24s; }
+.reveal[data-stagger="4"] { transition-delay: 0.32s; }
+.reveal[data-stagger="5"] { transition-delay: 0.4s; }
+.reveal[data-stagger="6"] { transition-delay: 0.48s; }
+.reveal[data-stagger="7"] { transition-delay: 0.56s; }
+.reveal[data-stagger="8"] { transition-delay: 0.64s; }
+
+/* ── Keyframe Animations ── */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-6px); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.55; }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes shimmer {
+  0%   { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+/* ── Marquee ── */
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 36s linear infinite;
+}
+
+.marquee-track:hover { animation-play-state: paused; }
+
+/* ── Scroll Down Indicator ── */
+.scroll-indicator {
+  position: absolute;
+  bottom: var(--sp-4);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-1);
+  color: var(--c-white);
+  font-size: var(--fs-xs);
+  letter-spacing: var(--ls-wider);
+  text-transform: uppercase;
+  opacity: 0.7;
+  animation: bounce 2.5s ease-in-out infinite;
+}
+
+.scroll-indicator svg { width: 20px; height: 20px; }
+
+/* ── Premium Hover Lift ── */
+.hover-lift {
+  transition: transform var(--dur-med) var(--ease-out), box-shadow var(--dur-med);
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* ── Reduced Motion Override ── */
+@include reduced-motion {
+  .reveal,
+  .reveal--fade-up {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .marquee-track { animation: none; }
+  .scroll-indicator { animation: none; }
+  .lightbox,
+  .lightbox.active { transition: none; }
+}
