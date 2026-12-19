@@ -11,10 +11,7 @@ export class HeroSlider {
 
     this.track = this.slider.querySelector('.hero-slider__track');
     this.slides = this.slider.querySelectorAll('.hero-slider__slide');
-    this.prevBtn = this.slider.querySelector('.hero-slider__nav--prev');
-    this.nextBtn = this.slider.querySelector('.hero-slider__nav--next');
     this.dots = this.slider.querySelectorAll('.hero-slider__dot');
-    this.counter = this.slider.querySelector('.hero-slider__counter-current');
 
     this.current = 0;
     this.total = this.slides.length;
@@ -37,9 +34,6 @@ export class HeroSlider {
 
   _init() {
     this._update();
-
-    this.prevBtn?.addEventListener('click', () => this._goTo(this.current - 1));
-    this.nextBtn?.addEventListener('click', () => this._goTo(this.current + 1));
 
     this.dots.forEach((dot) => {
       dot.addEventListener('click', () => {

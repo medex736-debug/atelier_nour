@@ -855,67 +855,11 @@ html[lang='ar'] .hero-slider__title { max-width: 20ch; }
   align-items: center;
 }
 
-// Slide counter + arrows — bottom right, architectural
-.hero-slider__controls {
-  position: absolute;
-  right: clamp(var(--sp-4), 5vw, var(--sp-6));
-  bottom: clamp(var(--sp-6), 12vh, var(--sp-8));
-  z-index: 4;
-  display: flex;
-  align-items: center;
-  gap: var(--sp-3);
-}
-
-.hero-slider__counter {
-  font-size: var(--fs-xs);
-  letter-spacing: var(--ls-label);
-  color: var(--c-stone);
-  font-variant-numeric: tabular-nums;
-}
-
-.hero-slider__counter-current { color: var(--c-white); }
-
 // Ghost button on imagery starts white
 .hero-slider .btn--ghost { color: var(--c-white); }
 
-// Direction-aware arrows in RTL
-html[dir='rtl'] .hero-slider__nav { transform: scaleX(-1); }
-
-// Controls mirror to the opposite corner so they never sit over the copy
-html[dir='rtl'] .hero-slider__controls {
-  right: auto;
-  left: clamp(var(--sp-4), 5vw, var(--sp-6));
-}
-
-@media (max-width: 767px) {
-  html[dir='rtl'] .hero-slider__controls { left: auto; }
-}
-
-.hero-slider__nav {
-  width: 44px;
-  height: 44px;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  color: var(--c-white);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1rem;
-  transition: background-color var(--dur-fast), border-color var(--dur-fast);
-}
-
-.hero-slider__nav:hover {
-  background: var(--c-white);
-  color: var(--c-black);
-  border-color: var(--c-white);
-}
-
 // Mobile: controls move under the content
 @media (max-width: 767px) {
-  .hero-slider__controls {
-    position: static;
-    margin-top: var(--sp-4);
-  }
-
   .hero-slider__content {
     display: flex;
     flex-direction: column;
