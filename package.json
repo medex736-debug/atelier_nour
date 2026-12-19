@@ -1,7 +1,7 @@
 {
-  "name": "atelier-nour",
+  "name": "mupltec",
   "version": "2.0.0",
-  "description": "Atelier Nour — boutique interior and architectural design studio. A premium, high-performance portfolio website.",
+  "description": "Mupltec — Luxury Interior Design & Fit-Out Company in Doha, Qatar. A premium, high-performance portfolio website.",
   "private": true,
   "scripts": {
     "dev": "vite",

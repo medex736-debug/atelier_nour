@@ -1,5 +1,5 @@
 // ============================================================================
-// ATELIER NOUR — Before/After Slider Component
+// MUPLTEC — Before/After Slider Component
 // Mouse + touch + click, clip-path based comparison
 // ============================================================================
 

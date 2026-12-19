@@ -1,17 +1,17 @@
 {
-  "name": "Atelier Nour",
-  "short_name": "Atelier Nour",
-  "description": "Boutique interior and architectural design studio — quiet luxury, timeless design.",
+  "name": "Mupltec",
+  "short_name": "Mupltec",
+  "description": "Interior design and fit-out company in Doha, Qatar — residential, commercial and hospitality interiors.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#FAF7F2",
-  "theme_color": "#161411",
+  "background_color": "#FCFBFA",
+  "theme_color": "#111111",
   "orientation": "portrait",
   "icons": [
     {
-      "src": "/favicon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
+      "src": "/favicon.png",
+      "sizes": "50x50",
+      "type": "image/png"
     }
   ],
   "lang": "en",

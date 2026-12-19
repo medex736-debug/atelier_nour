@@ -1,5 +1,5 @@
 // ============================================================================
-// ATELIER NOUR — Scroll Reveal Component
+// MUPLTEC — Scroll Reveal Component
 // IntersectionObserver-driven animations with reduced-motion support
 // ============================================================================
 

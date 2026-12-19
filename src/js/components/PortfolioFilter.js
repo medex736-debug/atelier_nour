@@ -1,7 +1,9 @@
 // ============================================================================
-// ATELIER NOUR — Portfolio Filter Component
+// MUPLTEC — Portfolio Filter Component
 // Category filtering with animation + lightbox integration
 // ============================================================================
+
+import { trackEvent } from './Tracking.js';
 
 export class PortfolioFilter {
   constructor(options = {}) {
@@ -18,6 +20,7 @@ export class PortfolioFilter {
         const filter = btn.dataset.filter;
         this._setActive(btn);
         this._filter(filter);
+        trackEvent('portfolio_filter', { filter });
       });
     });
   }

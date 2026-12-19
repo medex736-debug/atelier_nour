@@ -1,0 +1,58 @@
+{
+  "generated": "2026-12-18",
+  "brand": "Mupltec — Luxury Interior Design & Fit-Out (Doha, Qatar & Lebanon)",
+  "notes": "Organized photo archive. Active images are referenced across the site; archived images are unused/bloated originals kept for reference.",
+  "active": {
+    "brand": [
+      { "file": "brand/mupltec-logo.png", "role": "Logo", "usage": "All pages (header & footer)" },
+      { "file": "brand/favicon-mupltec.png", "role": "Favicon / touch icon", "usage": "All pages" }
+    ],
+    "team": [
+      { "file": "team/team-founder.jpg", "role": "Founder portrait", "usage": "About page" }
+    ],
+    "projects": [
+      { "file": "projects/hero-home.jpg", "role": "Hero slide 1", "category": "Luxury Interior Design", "usage": "Homepage hero slider" },
+      { "file": "projects/project-villa-doha.jpg", "role": "Villa Doha — hallway/interior", "category": "Residential · Doha", "usage": "Home hero, portfolio, case study, before/after" },
+      { "file": "projects/project-villa-living.jpg", "role": "Villa living room", "category": "Residential · Doha", "usage": "Home about, portfolio, products, hero slide alt" },
+      { "file": "projects/project-majlis-doha.jpg", "role": "Majlis seating", "category": "Residential · Qatar", "usage": "Home hero, portfolio, products, case study, journal" },
+      { "file": "projects/project-hotel-deluxe.jpg", "role": "Hotel deluxe room", "category": "Hospitality · Doha", "usage": "Portfolio, case study gallery, journal" },
+      { "file": "projects/project-beauty-lounge.jpg", "role": "Beauty lounge reception", "category": "Commercial · Doha", "usage": "Portfolio, case study gallery, journal" },
+      { "file": "projects/project-spa.jpg", "role": "Spa suite", "category": "Hospitality · Beirut", "usage": "Portfolio, case study gallery, journal" },
+      { "file": "projects/project-interior-living.jpg", "role": "Interior living", "category": "Residential · Doha", "usage": "Portfolio, products, case study gallery, journal" },
+      { "file": "projects/project-villa-grand.jpg", "role": "Villa grand", "category": "Residential · Doha", "usage": "Portfolio" },
+      { "file": "projects/project-villa-hallway.jpg", "role": "Villa hallway (before)", "category": "Residential · Doha", "usage": "Portfolio, case study before/after" },
+      { "file": "projects/project-service-interior.jpg", "role": "Service interior", "category": "Commercial · Doha", "usage": "Portfolio, products" },
+      { "file": "projects/project-luxury-home.jpg", "role": "Luxury home", "category": "Residential", "usage": "Journal hero, article hero, OG images" }
+    ]
+  },
+  "archived": {
+    "reason": "Unused across all pages / bloated unoptimized originals kept for reference",
+    "root": [
+      "hero.png (2.1 MB)",
+      "testimonials-bg.png (1.67 MB)",
+      "cafe-lumiere.png (2.1 MB)",
+      "residence-aster.png (2.0 MB)",
+      "villa-meridian.png (2.28 MB)",
+      "philosophy-icons.png (1.6 MB)",
+      "philosophy-icons-clean.png (1.14 MB)",
+      "icon-light.png (382 KB)",
+      "icon-materials.png (402 KB)",
+      "icon-timeless.png (361 KB)"
+    ],
+    "projects": [
+      "hero-home-2.jpg (157 KB)",
+      "hero-banner.jpg (104 KB)",
+      "project-consultation.jpg (80 KB)",
+      "project-execution.jpg (91 KB)",
+      "project-qatar-studio.jpg (11 KB)",
+      "project-renovation.jpg (67 KB)",
+      "project-majlis-evening.jpg (108 KB)"
+    ]
+  },
+  "recommendations": [
+    "Convert active project JPGs to WebP with AVIF fallback for ~30-50% size reduction",
+    "Add width/height attributes to all <img> tags to prevent layout shift",
+    "Preload the homepage hero image (projects/hero-home.jpg)",
+    "Serve responsive image variants (srcset) for mobile/tablet/desktop"
+  ]
+}

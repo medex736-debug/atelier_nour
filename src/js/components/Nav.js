@@ -1,5 +1,5 @@
 // ============================================================================
-// ATELIER NOUR — Navigation Component
+// MUPLTEC — Navigation Component
 // Sticky nav, mobile menu, scroll behavior, active states
 // ============================================================================
 

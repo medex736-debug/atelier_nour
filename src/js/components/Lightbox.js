@@ -1,5 +1,5 @@
 // ============================================================================
-// ATELIER NOUR — Lightbox Component
+// MUPLTEC — Lightbox Component
 // Image lightbox with keyboard navigation and focus trapping
 // ============================================================================
 

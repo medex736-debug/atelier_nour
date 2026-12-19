@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ateliernour.studio/sitemap.xml
+Sitemap: https://mupltec.com/sitemap.xml

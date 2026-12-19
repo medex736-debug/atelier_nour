@@ -1,66 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="https://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Journal and Article are omitted while SHOW_BLOG=false in vite.config.js.
+       Add them back when the blog is enabled. -->
   <url>
-    <loc>https://ateliernour.studio/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <loc>https://mupltec.com/</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://ateliernour.studio/images/hero.png</image:loc>
-      <image:title>Atelier Nour — Hero</image:title>
-    </image:image>
   </url>
   <url>
-    <loc>https://ateliernour.studio/about.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <loc>https://mupltec.com/services.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mupltec.com/portfolio.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mupltec.com/about.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ateliernour.studio/portfolio.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <loc>https://mupltec.com/case-study.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ateliernour.studio/services.html</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://ateliernour.studio/booking.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <loc>https://mupltec.com/products.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ateliernour.studio/contact.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <loc>https://mupltec.com/booking.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://ateliernour.studio/case-study.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <loc>https://mupltec.com/contact.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ateliernour.studio/journal.html</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ateliernour.studio/article.html</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-    <image:image>
-      <image:loc>https://ateliernour.studio/images/residence-aster.png</image:loc>
-      <image:title>The Art of Restraint</image:title>
-    </image:image>
   </url>
 </urlset>
