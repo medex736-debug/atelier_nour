@@ -826,16 +826,6 @@ html[dir='rtl'] .footer__links { align-items: flex-end; }
   padding-bottom: clamp(var(--sp-6), 12vh, var(--sp-8));
 }
 
-.hero-slider__eyebrow {
-  font-size: var(--fs-label);
-  font-weight: var(--fw-medium);
-  letter-spacing: var(--ls-label);
-  text-transform: uppercase;
-  color: var(--c-stone);
-  margin-bottom: var(--sp-2);
-  display: block;
-}
-
 .hero-slider__title {
   font-family: var(--ff-display);
   font-size: var(--fs-display);
