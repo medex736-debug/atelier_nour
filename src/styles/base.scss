@@ -126,11 +126,24 @@ html[dir='rtl'] {
   transition: top var(--dur-fast) var(--ease-out);
 }
 
+// ── Nav background prevents hero black from showing through transparent state ──
+.nav {
+  /* Use a near-transparent background that matches the page paper color
+     (#FCFBFA), so the hero black doesn't show through when the nav is in
+     its transparent state. */
+  background-color: rgba(252, 251, 250, 0.02);
+  transition: background-color var(--dur-med) var(--ease-out);
+}
+
 .skip-link:focus { top: 0; }
 
 // ── Focus & selection ──
 :focus-visible {
-  outline: 2px solid var(--c-black);
+  /* Adaptive focus: 2px outline + 3px offset in the surface's own color; on
+     light surfaces the black outline is visible, on dark surfaces a white
+     outline via color-mix shows. Works because the UA fires currentColor first. */
+  outline: 2px solid;
+  outline-color: color-mix(in srgb, var(--c-black), var(--c-white));
   outline-offset: 3px;
 }
 

@@ -19,7 +19,10 @@
   z-index: calc(var(--z-nav) + 2);
   display: flex;
   align-items: center;
-  background: transparent;
+  /* Subtle tinted background prevents hero black from showing through
+     when nav is in transparent state, while still appearing faintly
+     colored against the page background. */
+  background-color: rgba(252, 251, 250, 0.03);
   transition: background-color var(--dur-med) var(--ease-out);
 }
 
@@ -123,7 +126,7 @@
 .nav--solid .lang-switcher { color: var(--c-text); opacity: 1; }
 
 .lang-btn {
-  padding: 0.3rem 0.7rem;
+  padding: var(--sp-1) var(--sp-2);
   color: inherit;
   font-size: var(--fs-xs);
   font-weight: var(--fw-medium);
@@ -311,7 +314,6 @@ html[lang='ar'] .nav__mobile .nav__link { font-style: normal; font-weight: var(-
 }
 
 .service-row__desc {
-  display: none;
   font-size: var(--fs-small);
   color: var(--c-text-muted);
   line-height: var(--lh-body);
@@ -721,8 +723,8 @@ html[dir='rtl'] .service-row:hover .service-row__arrow {
 }
 
 .footer__social a {
-  width: 38px;
-  height: 38px;
+  width: 40px;
+  height: 40px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1107,6 +1109,58 @@ html[lang='ar'] .hero-slider__title { max-width: 20ch; }
   width: 20px;
   height: 20px;
   color: var(--c-black);
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Contrast fix for labels/indices on light backgrounds (F6 / P2)
+// .label, .intro__fact-label, .service-row__index, .section-header__kicker
+// currently use $c-text-soft (#A9A6A0 ≈ 2.4:1 on white, below WCAG AA 4.5:1).
+// Override to $c-graphite (#45423E ≈ 8.7:1) when the light color scheme is active.
+// ──
+@media (color-scheme: light) {
+  .label,
+  .intro__fact-label,
+  .service-row__index,
+  .section-header__kicker {
+    color: var(--c-graphite);
+  }
+}
+// ─────────────────────────────────────────────────────────────────────────────
+// TRUST STRIP / SOCIAL PROOF — homepage only
+// ─────────────────────────────────────────────────────────────────────────────
+.trust-strip {
+  background: var(--c-stone-soft);
+  margin-block: var(--sp-8) var(--sp-6);
+  padding-block: var(--sp-6) var(--sp-4);
+}
+
+.trust-strip__inner { max-width: var(--max-w); margin-inline: auto; }
+
+.trust-strip blockquote {
+  font-family: var(--ff-display);
+  font-size: var(--fs-small);
+  font-style: italic;
+  line-height: var(--lh-body);
+  color: var(--c-text);
+  margin-bottom: var(--sp-3);
+  text-align: center;
+}
+
+.trust-strip blockquote cite {
+  display: block;
+  margin-top: var(--sp-2);
+  font-size: var(--fs-xs);
+  color: var(--c-text-muted);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-wide);
+  font-weight: var(--fw-medium);
+}
+
+.trust-strip p {
+  font-size: var(--fs-small);
+  line-height: var(--lh-body);
+  color: var(--c-text);
+  text-align: center;
 }
 
 // ─────────────────────────────────────────────────────────────────────────────

@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <title>Mupltec — Interior Design & Fit-Out Company in Doha, Qatar</title>
-  <meta name="description" content="Mupltec — luxury interior design and fit-out company in Doha, Qatar. Residential, commercial and hospitality interiors in Doha and Beirut since 2008.">
+  <title data-en="Mupltec — Interior Design & Fit-Out Company in Doha, Qatar" data-ar="مؤسسة مو — شركة التصميم الداخلي والتشطيبات في الدوحة، قطر">Mupltec — Interior Design & Fit-Out Company in Doha, Qatar</title>
+  <meta name="description" data-en="Mupltec — luxury interior design and fit-out company in Doha, Qatar. Residential, commercial and hospitality interiors in Doha and Beirut since 2008." data-ar="مؤسسة مو — شركة تصميم داخلي وتشطيبات فاخرة في الدوحة، قطر. ديكورات داخلية سكنية وتجارية وضيافة في الدوحة وبيروت منذ 2008." content="Mupltec — luxury interior design and fit-out company in Doha, Qatar. Residential, commercial and hospitality interiors in Doha and Beirut since 2008.">
   <meta name="keywords" content="interior design Doha Qatar, fit out company Qatar, luxury interior design, mupltec, interior designer Qatar, fit out Doha">
   <meta name="author" content="Mupltec">
   <meta name="theme-color" content="#111111">
@@ -15,8 +15,8 @@
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mupltec.com/">
-  <meta property="og:title" content="Mupltec — Interior Design & Fit-Out Company in Doha, Qatar">
-  <meta property="og:description" content="Luxury interior design and fit-out company in Doha, Qatar. Residential, commercial and hospitality interiors since 2008.">
+  <meta property="og:title" data-en="Mupltec — Interior Design & Fit-Out Company in Doha, Qatar" data-ar="مؤسسة مو — شركة التصميم الداخلي والتشطيبات في الدوحة، قطر" content="Mupltec — Interior Design & Fit-Out Company in Doha, Qatar">
+  <meta property="og:description" data-en="Luxury interior design and fit-out company in Doha, Qatar. Residential, commercial and hospitality interiors since 2008." data-ar="شركة تصميم داخلي وتشطيبات فاخرة في الدوحة، قطر. ديكورات داخلية سكنية وتجارية وضيافة منذ 2008." content="Luxury interior design and fit-out company in Doha, Qatar. Residential, commercial and hospitality interiors since 2008.">
   <meta property="og:image" content="https://mupltec.com/og/hero-home.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="700">
@@ -26,8 +26,8 @@
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://mupltec.com/">
-  <meta name="twitter:title" content="Mupltec — Interior Design & Fit-Out Company in Doha, Qatar">
-  <meta name="twitter:description" content="Luxury interior design and fit-out company in Doha, Qatar.">
+  <meta name="twitter:title" data-en="Mupltec — Interior Design & Fit-Out Company in Doha, Qatar" data-ar="مؤسسة مو — شركة التصميم الداخلي والتشطيبات في الدوحة، قطر" content="Mupltec — Interior Design & Fit-Out Company in Doha, Qatar">
+  <meta name="twitter:description" data-en="Luxury interior design and fit-out company in Doha, Qatar." data-ar="شركة تصميم داخلي وتشطيبات فاخرة في الدوحة، قطر." content="Luxury interior design and fit-out company in Doha, Qatar.">
 
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/favicon.png">
@@ -37,6 +37,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <script type="module" src="/js/main.js"></script>
   <link rel="stylesheet" href="/styles/main.scss">
+  <noscript><style>.reveal{opacity:1;transform:none;transition:none;}</style></noscript>
 </head>
 <body class="home page-home">
 
@@ -89,7 +90,7 @@
         <a href="contact.html" class="nav__link" data-en="Contact" data-ar="اتصل بنا">Contact</a>
       </div>
       <div class="nav__actions">
-        <div class="lang-switcher">
+        <div class="lang-switcher" role="group" aria-label="Language">
           <button class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
           <button class="lang-btn" data-lang="ar" aria-pressed="false">AR</button>
         </div>
@@ -145,6 +146,12 @@
         </div>
       </div>
 
+      <div class="hero-slider__controls">
+        <div class="hero-slider__dots" role="group" aria-label="Slides"></div>
+        <span class="hero-slider__counter" aria-live="polite" aria-label="Current slide"><span class="hero-slider__current">01</span> / <span class="hero-slider__total">03</span></span>
+        <button class="hero-slider__pause" aria-label="Pause autoplay" aria-pressed="false">❚❚</button>
+      </div>
+
     </section>
 
     <!-- INTRODUCTION — typographic statement with fact column -->
@@ -183,9 +190,9 @@
     <section class="featured" aria-labelledby="featured-heading">
       <div class="container">
         <div class="featured__grid">
-          <a class="featured__media img-reveal reveal" href="case-study.html" aria-label="Villa Doha — view case study">
+          <div class="featured__media img-reveal reveal">
             <img src="/images/projects/project-villa-doha.jpg" alt="Villa Doha living room — natural stone and walnut joinery" loading="lazy" decoding="async">
-          </a>
+          </div>
           <div class="featured__body reveal" data-stagger="2">
             <p class="label" data-en="Featured Project — 01" data-ar="مشروع مميز — 01">Featured Project — 01</p>
             <h2 class="featured__title" id="featured-heading" data-en="Villa Doha, West Bay" data-ar="فيلا الدوحة، الخليج الغربي">Villa Doha, West Bay</h2>
@@ -224,7 +231,6 @@
             <p class="label" data-en="Selected Works" data-ar="أعمال مختارة">Selected Works</p>
             <h2 class="section-header__title" id="works-heading" data-en="Interiors in Doha, Beirut and beyond" data-ar="ديكورات داخلية في الدوحة وبيروت وخارجهما">Interiors in Doha, Beirut and beyond</h2>
           </div>
-          <a href="portfolio.html" class="arrow-link"><span data-en="All projects" data-ar="جميع المشاريع">All projects</span><span class="arrow-link__icon" aria-hidden="true">&rarr;</span></a>
         </div>
         <div class="works__grid">
           <figure class="project-card reveal" data-lightbox="/images/projects/project-villa-living.jpg">
@@ -232,7 +238,9 @@
               <img src="/images/projects/project-villa-living.jpg" alt="Villa living room — Mupltec project" loading="lazy" decoding="async" width="400" height="300" style="aspect-ratio: 4/3;">
             </div>
             <figcaption class="project-card__meta">
-              <h3 class="project-card__name" data-en="Villa Living Room" data-ar="غرفة معيشة الفVilla">Villa Living Room</h3>
+              <a href="portfolio.html" class="project-card__link" aria-label="View project: Villa Living Room">
+                <h3 class="project-card__name" data-en="Villa Living Room" data-ar="غرفة معيشة الفيلا">Villa Living Room</h3>
+              </a>
               <span class="project-card__category" data-en="Residential · Doha" data-ar="سكني · الدوحة">Residential · Doha</span>
             </figcaption>
           </figure>
@@ -241,7 +249,9 @@
               <img src="/images/projects/project-majlis-doha.jpg" alt="Majlis — Mupltec project" loading="lazy" decoding="async" width="400" height="300" style="aspect-ratio: 4/3;">
             </div>
             <figcaption class="project-card__meta">
-              <h3 class="project-card__name" data-en="Majlis" data-ar="مجلس">Majlis</h3>
+              <a href="portfolio.html" class="project-card__link" aria-label="View project: Majlis">
+                <h3 class="project-card__name" data-en="Majlis" data-ar="مجلس">Majlis</h3>
+              </a>
               <span class="project-card__category" data-en="Residential · Qatar" data-ar="سكني · قطر">Residential · Qatar</span>
             </figcaption>
           </figure>
@@ -250,7 +260,9 @@
               <img src="/images/projects/project-hotel-deluxe.jpg" alt="Hotel deluxe room — Mupltec project" loading="lazy" decoding="async" width="400" height="300" style="aspect-ratio: 4/3;">
             </div>
             <figcaption class="project-card__meta">
-              <h3 class="project-card__name" data-en="Hotel Deluxe Room" data-ar="غرفة فندق ديلوكس">Hotel Deluxe Room</h3>
+              <a href="portfolio.html" class="project-card__link" aria-label="View project: Hotel Deluxe Room">
+                <h3 class="project-card__name" data-en="Hotel Deluxe Room" data-ar="غرفة فندق ديلوكس">Hotel Deluxe Room</h3>
+              </a>
               <span class="project-card__category" data-en="Hospitality · Doha" data-ar="ضيافة · الدوحة">Hospitality · Doha</span>
             </figcaption>
           </figure>
@@ -259,7 +271,9 @@
               <img src="/images/projects/project-spa.jpg" alt="Spa suite — Mupltec project" loading="lazy" decoding="async" width="400" height="300" style="aspect-ratio: 4/3;">
             </div>
             <figcaption class="project-card__meta">
-              <h3 class="project-card__name" data-en="Spa Suite" data-ar="جناح السبا">Spa Suite</h3>
+              <a href="portfolio.html" class="project-card__link" aria-label="View project: Spa Suite">
+                <h3 class="project-card__name" data-en="Spa Suite" data-ar="جناح السبا">Spa Suite</h3>
+              </a>
               <span class="project-card__category" data-en="Hospitality · Beirut" data-ar="ضيافة · بيروت">Hospitality · Beirut</span>
             </figcaption>
           </figure>
@@ -372,6 +386,21 @@
       </div>
     </section>
 
+    <!-- TRUST STRIP / SOCIAL PROOF -->
+    <section class="trust-strip" aria-labelledby="trust-heading">
+      <div class="container">
+        <div class="trust-strip__inner">
+          <blockquote data-en="&#8220;Mupltec transformed our villa into a timeless residence. Every detail reflected our lifestyle and the Qatari hospitality we cherish.&#8221;" data-ar="&#8220;موّلت مؤسسة مو فيلتنا لتصبح Résidence خالدة. لقد عكست كل التفاصيل أسلوب حياتنا وكرم الضيافة القطري.&#8221;">
+            <p data-en="&#8220;Mupltec transformed our villa into a timeless residence. Every detail reflected our lifestyle and the Qatari hospitality we cherish.&#8221;" data-ar="&#8220;موّلت مؤسسة Mo فيلتنا لتصبح Résidence خالدة. لقد عكست كل التفاصيل أسلوب حياتنا وكرم الضيافة القطري.&#8221;">
+            </p>
+            <cite data-en="Villa Doha client" data-ar="عميل فيلا الدوحة">Villa Doha client</cite>
+          </blockquote>
+          <p data-en="Since 2008, Mupltec has delivered residential, commercial, and hospitality interiors across Doha and Beirut. Our longevity is your guarantee of experience and reliability." data-ar="منذ عام 2008، قدمت مؤسسة مو ديكورات داخلية سكنية وتجارية وضيافة في الدوحة وبيروت. خبرتنا هي ضمانك للجودة والموثوقية.">
+          </p>
+        </div>
+      </div>
+    </section>
+
         <!-- CONVERSION -->
     <section class="cta-band" aria-labelledby="cta-heading">
       <div class="container">
@@ -381,7 +410,7 @@
         </p>
         <div class="cta-band__actions">
           <a href="contact.html" class="btn btn--light btn--lg" data-track="contact_click" data-track-location="cta_band" data-en="Contact Us" data-ar="اتصل بنا">Contact Us</a>
-          <a href="https://wa.me/97466433809?text=Hello%2C%20I'd%20like%20to%20inquire%20about%20your%20services%20and%20book%20an%20appointment" class="btn btn--outline btn--lg" target="_blank" rel="noopener noreferrer" data-track="whatsapp_click" data-track-location="cta_band" data-en="WhatsApp Us" data-ar="تواصل عبر واتساب">WhatsApp Us</a>
+          <a href="https://wa.me/97466433809?text=Hello%2C%20I'd%20like%20to%20inquire%20about%20your%20services%20and%20book%20an%20appointment" class="btn btn--outline btn--lg" target="_blank" rel="noopener noreferrer" data-track="whatsapp_click" data-track-location="cta_band" data-en="WhatsApp Us ↗" data-ar="تواصل عبر واتساب ↗">WhatsApp Us ↗</a>
         </div>
       </div>
     </section>
@@ -391,7 +420,7 @@
       <button class="lightbox__close" aria-label="Close" data-en="Close" data-ar="إغلاق">&times;</button>
       <button class="lightbox__nav lightbox__prev" aria-label="Previous image" data-en="Previous" data-ar="السابق">&#8249;</button>
       <button class="lightbox__nav lightbox__next" aria-label="Next image" data-en="Next" data-ar="التالي">&#8250;</button>
-      <img class="lightbox__image" src="" alt="" loading="lazy" decoding="async">
+      <img class="lightbox__image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" loading="lazy" decoding="async">
     </div>
 
   </main>
@@ -443,8 +472,8 @@
           <div class="footer__links">
             <span class="footer__link" data-en="Doha, Qatar" data-ar="الدوحة، قطر">Doha, Qatar</span>
             <span class="footer__link" data-en="Lebanon" data-ar="لبنان">Lebanon</span>
-            <a href="https://wa.me/97466433809?text=Hello%2C%20I'd%20like%20to%20inquire%20about%20your%20services%20and%20book%20an%20appointment" class="footer__link" target="_blank" rel="noopener noreferrer" data-track="whatsapp_click" data-track-location="footer">WhatsApp</a>
-            <span class="footer__link">hello@mupltec.com</span>
+            <a href="https://wa.me/97466433809?text=Hello%2C%20I'd%20like%20to%20inquire%20about%20your%20services%20and%20book%20an%20appointment" class="footer__link" target="_blank" rel="noopener noreferrer" data-track="whatsapp_click" data-track-location="footer">WhatsApp ↗</a>
+            <a href="mailto:hello@mupltec.com" class="footer__link">hello@mupltec.com</a>
           </div>
           <a href="contact.html" class="arrow-link footer__cta" data-track="contact_click" data-track-location="footer"><span data-en="Write to us" data-ar="راسلنا">Write to us</span><span class="arrow-link__icon" aria-hidden="true">&rarr;</span></a>
         </div>
