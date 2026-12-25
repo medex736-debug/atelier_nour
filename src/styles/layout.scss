@@ -112,8 +112,6 @@
 
 .featured__media:hover img { transform: scale(1.03); }
 
-.featured__body .label { margin-bottom: var(--sp-2); }
-
 .featured__title {
   font-size: var(--fs-h2);
   font-weight: var(--fw-light);
@@ -222,8 +220,6 @@
   background: var(--c-black);
   color: var(--c-white);
 }
-
-.products-strip .label { color: var(--c-fog); }
 
 .products-strip__header {
   display: flex;
@@ -802,15 +798,6 @@ html[dir='rtl'] .about-story .drop-cap::first-letter {
 .process__step {
   border-top: var(--border-strong);
   padding-top: var(--space-3);
-}
-
-.process__num {
-  display: block;
-  font-size: var(--fs-label);
-  font-weight: var(--fw-medium);
-  letter-spacing: var(--ls-label);
-  color: var(--c-neutral);
-  margin-bottom: var(--space-3);
 }
 
 .process__step-title {

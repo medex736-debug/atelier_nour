@@ -298,14 +298,6 @@ html[lang='ar'] .nav__mobile .nav__link { font-style: normal; font-weight: var(-
   .service-row__desc { display: block; }
 }
 
-.service-row__index {
-  font-size: var(--fs-xs);
-  font-weight: var(--fw-medium);
-  letter-spacing: var(--ls-label);
-  color: var(--c-text-soft);
-  font-variant-numeric: tabular-nums;
-}
-
 .service-row__name {
   font-family: var(--ff-display);
   font-size: clamp(1.375rem, 2.5vw, 1.75rem);
@@ -332,7 +324,6 @@ html[lang='ar'] .nav__mobile .nav__link { font-style: normal; font-weight: var(-
 }
 
 .service-row:hover .service-row__desc { color: var(--c-fog); }
-.service-row:hover .service-row__index { color: var(--c-fog); }
 
 .service-row:hover .service-row__arrow {
   transform: translateX(4px);
@@ -973,16 +964,6 @@ html[lang='ar'] .hero-slider__title { max-width: 20ch; }
   margin-bottom: clamp(var(--sp-5), 7vw, var(--sp-7));
 }
 
-.section-header__kicker {
-  font-size: var(--fs-label);
-  font-weight: var(--fw-medium);
-  letter-spacing: var(--ls-label);
-  text-transform: uppercase;
-  color: var(--c-text-soft);
-  margin-bottom: var(--sp-2);
-  display: block;
-}
-
 .section-header__title {
   font-size: var(--fs-h2);
   font-weight: var(--fw-light);
@@ -1111,20 +1092,6 @@ html[lang='ar'] .hero-slider__title { max-width: 20ch; }
   color: var(--c-black);
 }
 
-// ─────────────────────────────────────────────────────────────────────────────
-// Contrast fix for labels/indices on light backgrounds (F6 / P2)
-// .label, .intro__fact-label, .service-row__index, .section-header__kicker
-// currently use $c-text-soft (#A9A6A0 ≈ 2.4:1 on white, below WCAG AA 4.5:1).
-// Override to $c-graphite (#45423E ≈ 8.7:1) when the light color scheme is active.
-// ──
-@media (color-scheme: light) {
-  .label,
-  .intro__fact-label,
-  .service-row__index,
-  .section-header__kicker {
-    color: var(--c-graphite);
-  }
-}
 // ─────────────────────────────────────────────────────────────────────────────
 // TRUST STRIP / SOCIAL PROOF — homepage only
 // ─────────────────────────────────────────────────────────────────────────────

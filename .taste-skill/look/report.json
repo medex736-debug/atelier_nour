@@ -1,0 +1,840 @@
+{
+ "format": "taste-look/1",
+ "kind": "site",
+ "views": [
+  {
+   "height": 900,
+   "width": 1440,
+   "reduced": false,
+   "scroll": 5696,
+   "firstBytes": 447046,
+   "samples": 50,
+   "shape": {
+    "type": [
+     45,
+     400,
+     108,
+     -15
+    ],
+    "fill": [
+     228,
+     220,
+     205
+    ],
+    "bands": [
+     72,
+     832,
+     1540,
+     3029,
+     3854,
+     4283,
+     5087,
+     5521
+    ],
+    "spread": [
+     [
+      0,
+      8,
+      26,
+      84
+     ],
+     [
+      74,
+      8,
+      26,
+      84
+     ]
+    ],
+    "menu": [
+     [
+      11,
+      2,
+      10,
+      4
+     ],
+     [
+      42,
+      2,
+      3,
+      4
+     ],
+     [
+      47,
+      2,
+      3,
+      4
+     ],
+     [
+      53,
+      2,
+      3,
+      4
+     ],
+     [
+      78,
+      2,
+      4,
+      4
+     ],
+     [
+      81,
+      2,
+      4,
+      4
+     ],
+     [
+      86,
+      2,
+      3,
+      4
+     ]
+    ],
+    "heading": [
+     27,
+     37,
+     45,
+     11
+    ],
+    "media": [
+     0,
+     8,
+     26,
+     84
+    ],
+    "action": [
+     43,
+     59,
+     15,
+     6
+    ],
+    "rhythm": [
+     84,
+     79,
+     165,
+     92,
+     48,
+     79
+    ],
+    "tones": [
+     19,
+     12,
+     3,
+     3,
+     12,
+     20,
+     24,
+     14,
+     4,
+     4,
+     15,
+     26,
+     16,
+     12,
+     5,
+     5,
+     15,
+     24,
+     18,
+     11,
+     2,
+     2,
+     6,
+     15
+    ],
+    "accent": null
+   },
+   "controls": 48,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(1)",
+     "what": "Computed colors give 1.91:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(2)",
+     "what": "Computed colors give 1.91:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(3)",
+     "what": "Computed colors give 1.91:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(4)",
+     "what": "Computed colors give 1.91:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#hero-heading",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#featured-heading",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#works-heading",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#services-heading",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    }
+   ],
+   "counts": {
+    "contrast": 16,
+    "serif": 7
+   },
+   "inspectMs": 1594,
+   "image": "desktop.jpg",
+   "frames": [
+    0,
+    438,
+    876,
+    1314,
+    1753,
+    2191,
+    2629,
+    3067,
+    3505,
+    3943,
+    4382,
+    4820,
+    5258,
+    5696
+   ],
+   "elapsedMs": 5216
+  },
+  {
+   "height": 844,
+   "width": 390,
+   "reduced": false,
+   "scroll": 7334,
+   "firstBytes": 724014,
+   "samples": 47,
+   "shape": {
+    "type": [
+     27,
+     400,
+     108,
+     -15
+    ],
+    "fill": [
+     228,
+     220,
+     205
+    ],
+    "bands": [
+     72,
+     902,
+     1718,
+     3327,
+     4328,
+     5090,
+     5897,
+     6390
+    ],
+    "menu": [
+     [
+      3,
+      3,
+      28,
+      3
+     ],
+     [
+      43,
+      2,
+      13,
+      5
+     ],
+     [
+      56,
+      2,
+      13,
+      5
+     ],
+     [
+      73,
+      2,
+      10,
+      5
+     ],
+     [
+      86,
+      2,
+      11,
+      5
+     ]
+    ],
+    "heading": [
+     0,
+     47,
+     100,
+     7
+    ],
+    "media": [
+     0,
+     9,
+     100,
+     30
+    ],
+    "action": [
+     25,
+     67,
+     51,
+     6
+    ],
+    "rhythm": [
+     98,
+     97,
+     191,
+     119,
+     90,
+     84
+    ]
+   },
+   "controls": 46,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(1)",
+     "what": "Computed colors give 1.91:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(2)",
+     "what": "Computed colors give 1.91:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(3)",
+     "what": "Computed colors give 1.91:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(4)",
+     "what": "Computed colors give 1.91:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#hero-heading",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#featured-heading",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#works-heading",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#services-heading",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    }
+   ],
+   "counts": {
+    "contrast": 16,
+    "serif": 7
+   },
+   "inspectMs": 464,
+   "image": "phone.jpg",
+   "frames": [
+    0,
+    667,
+    1333,
+    2000,
+    2667,
+    3334,
+    4000,
+    4667,
+    5334,
+    6001,
+    6667,
+    7334
+   ],
+   "elapsedMs": 2989
+  },
+  {
+   "height": 768,
+   "width": 1024,
+   "reduced": false,
+   "scroll": 5070,
+   "firstBytes": 869166,
+   "samples": 50,
+   "shape": {
+    "type": [
+     32,
+     400,
+     108,
+     -15
+    ],
+    "fill": [
+     228,
+     220,
+     205
+    ],
+    "menu": [
+     [
+      5,
+      2,
+      15,
+      5
+     ],
+     [
+      39,
+      2,
+      5,
+      5
+     ],
+     [
+      46,
+      2,
+      5,
+      5
+     ],
+     [
+      54,
+      2,
+      5,
+      5
+     ],
+     [
+      80,
+      2,
+      5,
+      5
+     ],
+     [
+      84,
+      2,
+      5,
+      5
+     ],
+     [
+      91,
+      2,
+      4,
+      5
+     ]
+    ],
+    "heading": [
+     27,
+     42,
+     45,
+     9
+    ],
+    "media": [
+     0,
+     9,
+     26,
+     88
+    ],
+    "action": [
+     40,
+     62,
+     19,
+     7
+    ],
+    "rhythm": [
+     88,
+     73,
+     164,
+     97,
+     51,
+     78
+    ]
+   },
+   "controls": 48,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(1)",
+     "what": "Computed colors give 1.91:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(2)",
+     "what": "Computed colors give 1.91:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(3)",
+     "what": "Computed colors give 1.91:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(4)",
+     "what": "Computed colors give 1.91:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#hero-heading",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#featured-heading",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#works-heading",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#services-heading",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    }
+   ],
+   "counts": {
+    "contrast": 16,
+    "serif": 7
+   },
+   "inspectMs": 357,
+   "image": "1024x768.jpg",
+   "elapsedMs": 448
+  },
+  {
+   "height": 1024,
+   "width": 768,
+   "reduced": false,
+   "scroll": 4656,
+   "firstBytes": 1027797,
+   "samples": 50,
+   "shape": {
+    "type": [
+     28,
+     400,
+     108,
+     -15
+    ],
+    "fill": [
+     228,
+     220,
+     205
+    ],
+    "menu": [
+     [
+      5,
+      2,
+      19,
+      4
+     ],
+     [
+      36,
+      2,
+      6,
+      3
+     ],
+     [
+      45,
+      2,
+      6,
+      3
+     ],
+     [
+      54,
+      2,
+      6,
+      3
+     ],
+     [
+      74,
+      2,
+      7,
+      4
+     ],
+     [
+      81,
+      2,
+      7,
+      4
+     ],
+     [
+      90,
+      2,
+      5,
+      4
+     ]
+    ],
+    "heading": [
+     28,
+     36,
+     45,
+     6
+    ],
+    "media": [
+     0,
+     7,
+     26,
+     74
+    ],
+    "action": [
+     37,
+     51,
+     26,
+     5
+    ],
+    "rhythm": [
+     74,
+     57,
+     101,
+     73,
+     45,
+     52
+    ]
+   },
+   "controls": 48,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(1)",
+     "what": "Computed colors give 1.91:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(2)",
+     "what": "Computed colors give 1.91:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(3)",
+     "what": "Computed colors give 1.91:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(4)",
+     "what": "Computed colors give 1.91:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#hero-heading",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#featured-heading",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#works-heading",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#services-heading",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    }
+   ],
+   "counts": {
+    "contrast": 16,
+    "serif": 7
+   },
+   "inspectMs": 365,
+   "image": "768x1024.jpg",
+   "elapsedMs": 481
+  },
+  {
+   "height": 720,
+   "width": 320,
+   "reduced": true,
+   "scroll": 7548,
+   "firstBytes": 724014,
+   "samples": 72,
+   "shape": {
+    "type": [
+     25,
+     400,
+     108,
+     -15
+    ],
+    "fill": [
+     228,
+     220,
+     205
+    ],
+    "menu": [
+     [
+      4,
+      3,
+      24,
+      4
+     ],
+     [
+      31,
+      2,
+      16,
+      6
+     ],
+     [
+      46,
+      2,
+      16,
+      6
+     ],
+     [
+      68,
+      2,
+      13,
+      6
+     ],
+     [
+      83,
+      2,
+      14,
+      6
+     ]
+    ],
+    "heading": [
+     0,
+     50,
+     100,
+     7
+    ],
+    "media": [
+     0,
+     10,
+     100,
+     30
+    ],
+    "action": [
+     19,
+     73,
+     62,
+     7
+    ],
+    "rhythm": [
+     104,
+     113,
+     204,
+     158,
+     115,
+     99
+    ]
+   },
+   "controls": 46,
+   "findings": [
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(1)",
+     "what": "Computed colors give 1.91:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(2)",
+     "what": "Computed colors give 1.91:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(3)",
+     "what": "Computed colors give 1.91:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "contrast",
+     "where": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(4)",
+     "what": "Computed colors give 1.91:1 against the nearest solid surface. Inspect actual pixels, aim for 4.5:1."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#hero-heading",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#featured-heading",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#works-heading",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#services-heading",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    }
+   ],
+   "counts": {
+    "contrast": 16,
+    "serif": 7
+   },
+   "inspectMs": 454,
+   "image": "320x720.jpg",
+   "reflow": [
+    {
+     "standard": 16,
+     "root": 16,
+     "extra": 0
+    },
+    {
+     "standard": 20,
+     "root": 20,
+     "extra": 0
+    },
+    {
+     "standard": 32,
+     "root": 32,
+     "extra": 0
+    }
+   ],
+   "elapsedMs": 1002
+  }
+ ],
+ "readyMs": 1470,
+ "sampledMs": 11608,
+ "elapsedMs": 16080,
+ "page": "page.jpg",
+ "overview": "overview.jpg"
+}
